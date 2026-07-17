@@ -1,0 +1,12 @@
+namespace CRM.Api.Responses.Contacts;
+
+public class ContactResponse
+{
+    public Guid Id { get; set; }
+    public Guid CustomerId { get; set; }
+    public required string FirstName { get; set; }
+    public required string LastName { get; set; }
+    public string? Email { get; set; }
+    public string? Phone { get; set; }
+    public string? Position { get; set; }
+}

@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CRM.Api/CRM.Api.csproj" />
+  </Folder>
+</Solution>

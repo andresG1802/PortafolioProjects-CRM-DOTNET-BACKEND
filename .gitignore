@@ -1,0 +1,14 @@
+## .NET
+bin/
+obj/
+*.user
+.vs/
+
+## Rider / VS Code
+.idea/
+*.suo
+
+## Node (future frontend)
+node_modules/
+dist/
+.env
